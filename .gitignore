@@ -1,0 +1,45 @@
+# ---------- dependencies (any folder: web/, backend/, app/) ----------
+node_modules/
+.pnpm-store/
+.yarn/
+
+# ---------- build output ----------
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# ---------- Cloudflare / Wrangler ----------
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# ---------- environment & secrets ----------
+.env
+.env.*
+!.env.example
+
+# ---------- mobile app (app/) ----------
+.expo/
+ios/Pods/
+android/.gradle/
+*.jks
+*.keystore
+
+# ---------- logs ----------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# ---------- test output ----------
+coverage/

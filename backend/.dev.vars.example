@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+# Generate a strong secret: openssl rand -base64 48
+JWT_SECRET=change-me-to-a-long-random-string-at-least-32-chars
+# Only needed when TURNSTILE_ENABLED=true. This is Cloudflare's always-pass test key.
+TURNSTILE_SECRET=1x0000000000000000000000000000000AA

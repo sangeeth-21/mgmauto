@@ -1,0 +1,26 @@
+{
+  "name": "mgmauto-api",
+  "version": "1.0.0",
+  "description": "Cloudflare Workers API (Hono + D1 + R2 + KV)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --env production",
+    "typegen": "wrangler types",
+    "typecheck": "tsc --noEmit",
+    "db:migrate:local": "wrangler d1 migrations apply DB --local",
+    "db:migrate:remote": "wrangler d1 migrations apply DB --remote --env production",
+    "db:migration:new": "wrangler d1 migrations create DB",
+    "test:smoke": "./scripts/smoke-test.sh"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.9.1",
+    "hono": "^4.13.23",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "wrangler": "^4.169.0"
+  },
+  "private": true,
+  "type": "module"
+}
